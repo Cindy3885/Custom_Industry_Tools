@@ -6,6 +6,7 @@
 ![Platform](https://img.shields.io/badge/Platform-GitHub%20Pages-black)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
+
 ---
 
 ## 1. Project Overview
@@ -85,22 +86,15 @@ The tools cover equipment selection, technical calculations, material estimation
 
 A developing collection focused on commercial vehicle repair, parts identification, damage assessment and workshop operations.
 
-Planned areas include:
-
-- Heavy Vehicle Damage Assessment Assistant.
-- Damage-to-Parts Mapping.
-- Repair-versus-Replacement Decision Support.
-- Quote Completeness Checker.
-- Labour Estimation Tools.
-- Supplementary Damage Assessment.
-- Parts Identification Confidence Checker.
-- Workshop Repair & Downtime Management.
-
 Additional tools will be documented as they become available.
 
 **View the Fuel Trip & Profitability Calculator here:**
 
 https://cindy3885.github.io/GP-truck-aid-digital-operations-tools/fleet-management
+
+**Heavy Vehicle Workshop Management Tools here:**
+
+https://cindy3885.github.io/MotionBase/#/tools
 
 ---
 
