@@ -98,7 +98,27 @@ https://cindy3885.github.io/MotionBase/#/tools
 
 ---
 
-### 3.3 Future Industry Collections
+## 3.3 Supplier JSON Extractor
+
+**Project Origin:** Shopify with Supplier Catalogue API Integration
+
+A browser-based tool designed to extract supplier information from JSON response files.
+
+The tool allows users to select an existing JSON file from their computer and process its contents to retrieve the supplier information they need.
+
+### Features
+
+- Select and load a JSON response file.
+- Extract supplier information from the selected file.
+- Simplify the process of retrieving supplier data.
+- Accessible through a dedicated webpage.
+
+### Live Demo
+
+[Open Supplier JSON Extractor](https://cindy3885.github.io/Custom_Industry_Tools/supplier-extractor/)
+
+
+### 3.4 Future Industry Collections
 
 The repository is intended to accommodate additional industries and projects.
 
